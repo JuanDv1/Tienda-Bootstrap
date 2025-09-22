@@ -1,0 +1,125 @@
+header {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background-color: #01aaa2;
+    color: white;
+}
+
+.navbar-custom {
+    background-color: #226e6a; 
+}
+
+
+h5 {
+    margin-bottom: 0.5rem;
+}
+
+.shop-header {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.shop-header h1 {
+    font-size: 3.5rem;
+    font-weight: bold;
+}
+
+.shop-header h3 {
+    font-size: 1.5rem;
+    font-weight: 300;
+    margin-bottom: 15px;
+}
+
+.social-icons a:hover {
+    color: #dcdcdc;
+}
+
+.btn-primary {
+    background-color: #01aaa2;
+    border-color: #01aaa2;
+}
+
+.btn-primary:hover {
+    background-color: #226e6a;
+    border-color: #226e6a;
+}
+
+.btn-success {
+    background-color: #01aaa2;
+    border-color: #01aaa2;
+}
+
+.btn-success:hover {
+    background-color: #226e6a;
+    border-color: #226e6a;
+}
+
+/* Títulos de secciones */
+h1, h2 {
+    color: #226e6a;
+    font-weight: 600;
+}
+
+/* Cards de productos */
+.card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease-in-out;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 4px 8px rgba(1, 170, 162, 0.2);
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card-title {
+    color: #226e6a;
+    font-weight: 500;
+    min-height: 2.5rem; /* Altura mínima para 2 líneas */
+    display: flex;
+    align-items: center;
+}
+
+.card-text {
+    color: #01aaa2;
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-top: auto; /* Empuja el precio hacia abajo */
+}
+
+.card .btn {
+    margin-top: 0.5rem; /* Espacio pequeño entre precio y botón */
+}
+
+/* Lista de categorías */
+.list-group-item {
+    border-color: #e0e0e0;
+}
+
+.list-group-item:hover {
+    background-color: #f0fffe;
+    color: #226e6a;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background-color: #226e6a;
+}
+
+footer .btn {
+    background-color: #01aaa2;
+}
+
+footer .btn:hover {
+    background-color: #0d8680;
+}

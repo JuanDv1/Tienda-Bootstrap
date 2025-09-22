@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina web que utiliza Bootstrap 5</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts - Fugaz One -->
+    <link href="https://fonts.googleapis.com/css2?family=Fugaz+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="validacion.js"></script>
+    <script src="filtros.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="container-fluid">
+            <div class="align-items-center">
+                <div class="shop-header">
+                    <h1>NutriForce</h1>
+                    <h3>Energía y fuerza para superar tus límites</h3>
+                    <p>En NutriForce encuentras suplementos deportivos de calidad pensados para alcanzar tus objetivos
+                        fitness.</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Bienvenido a NutriForce</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#seccion1">Potencia tus entrenamientos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#seccion2">Nuestros productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#seccion3">Sugiere un producto</a </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <div class="container-fluid mt-5" id="seccion1">
+        <h1>Potencia tus entrenamientos</h1>
+        <!-- Carrusel -->
+        <div id="carouselProductos" class="carousel slide mb-4" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="images/dragon_pharma.jpg" class="d-block w-100" style="height: 300px; object-fit: cover;" alt="Promo 1">
+                </div>
+                <div class="carousel-item">
+                    <img src="images/best_protein.jpg" class="d-block w-100" style="height: 300px; object-fit: cover;" alt="Promo 2">
+                </div>
+                <div class="carousel-item">
+                    <img src="images/bum.jpg" class="d-block w-100" style="height: 300px; object-fit: cover;" alt="Promo 3">
+                </div>
+            </div>
+            <!-- Controles del carrusel -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselProductos"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselProductos"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+            </button>
+        </div>
+    </div>
+
+    <div class="container-fluid" id="seccion2">
+        <h2>Categorías principales</h2>
+        <!-- Cuerpo principal con barra lateral y productos -->
+        <div class="row g-3">
+
+            <!-- Barra lateral (Categorías) -->
+            <aside class="col-sm-2 col-md-4">
+                <ul class="list-group">
+                    <li class="list-group-item categoria-item active" data-categoria="todos">Todos</li>
+                    <li class="list-group-item categoria-item" data-categoria="proteinas">Proteínas</li>
+                    <li class="list-group-item categoria-item" data-categoria="pre-entrenos">Pre-Entrenos</li>
+                    <li class="list-group-item categoria-item" data-categoria="vitaminas">Vitaminas</li>
+                    <li class="list-group-item categoria-item" data-categoria="creatinas">Creatinas</li>
+                    <li class="list-group-item categoria-item" data-categoria="otros">Otros</li>
+                </ul>
+            </aside>
+
+            <!-- Sección de productos -->
+            <main class="col-sm-10 col-md-8">
+                <h2>Productos destacados</h2>
+                <div class="row g-3">
+                    <!-- Producto 1 -->
+                    <div class="col-12 col-sm-4 col-md-3 col-lg-2 producto-item" data-categoria="proteinas">
+                        <div class="card">
+                            <img src="images/protein_dp_brownie.jpg" class="card-img-top" alt="Producto 1">
+                            <div class="card-body">
+                                <h6 class="card-title">Proteina Dragon Pharma - Sabor Brownie</h6>
+                                <p class="card-text">$50.00</p>
+                                <button class="btn btn-success">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 2 -->
+                    <div class="col-12 col-sm-4 col-md-3 col-lg-2 producto-item" data-categoria="proteinas">
+                        <div class="card">
+                            <img src="images/protein_ps.jpg" class="card-img-top" alt="Producto 2">
+                            <div class="card-body">
+                                <h6 class="card-title">Proteina ProScience - Sabor Chocolate</h6>
+                                <p class="card-text">$35.00</p>
+                                <button class="btn btn-success">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 3 -->
+                    <div class="col-12 col-sm-4 col-md-3 col-lg-2 producto-item" data-categoria="pre-entrenos">
+                        <div class="card">
+                            <img src="images/bum_pe.jpeg" class="card-img-top" alt="Producto 3">
+                            <div class="card-body">
+                                <h6 class="card-title">Pre-Entreno BUM - Sabor Peach Mango</h6>
+                                <p class="card-text">$60.00</p>
+                                <button class="btn btn-success">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 4 -->
+                    <div class="col-12 col-sm-4 col-md-3 col-lg-2 producto-item" data-categoria="creatinas">
+                        <div class="card">
+                            <img src="images/creatine_dp.jpg" class="card-img-top" alt="Producto 4">
+                            <div class="card-body">
+                                <h6 class="card-title">Creatina Dragon Pharma</h6>
+                                <p class="card-text">$40.00</p>
+                                <button class="btn btn-success">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 5 -->
+                    <div class="col-12 col-sm-4 col-md-3 col-lg-2 producto-item" data-categoria="proteinas">
+                        <div class="card">
+                            <img src="images/whey_p.jpg" class="card-img-top" alt="Producto 5">
+                            <div class="card-body">
+                                <h6 class="card-title">ON Whey Protein - Sabor Vainilla</h6>
+                                <p class="card-text">$50.00</p>
+                                <button class="btn btn-success">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 6 -->
+                    <div class="col-12 col-sm-4 col-md-3 col-lg-2 producto-item" data-categoria="vitaminas">
+                        <div class="card">
+                            <img src="images/ps_omega3.jpg" class="card-img-top" alt="Producto 6">
+                            <div class="card-body">
+                                <h6 class="card-title">PS Omega 3</h6>
+                                <p class="card-text">$35.00</p>
+                                <button class="btn btn-success">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 7 -->
+                    <div class="col-12 col-sm-4 col-md-3 col-lg-2 producto-item" data-categoria="vitaminas">
+                        <div class="card">
+                            <img src="images/producto7.jpg" class="card-img-top" alt="Producto 7">
+                            <div class="card-body">
+                                <h6 class="card-title">BCAA ProScience</h6>
+                                <p class="card-text">$45.00</p>
+                                <button class="btn btn-success">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 8 -->
+                    <div class="col-12 col-sm-4 col-md-3 col-lg-2 producto-item" data-categoria="otros">
+                        <div class="card">
+                            <img src="images/producto8.jpg" class="card-img-top" alt="Producto 8">
+                            <div class="card-body">
+                                <h6 class="card-title">Quemador de Grasa Hydroxycut</h6>
+                                <p class="card-text">$55.00</p>
+                                <button class="btn btn-success">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 9 -->
+                    <div class="col-12 col-sm-4 col-md-3 col-lg-2 producto-item" data-categoria="vitaminas">
+                        <div class="card">
+                            <img src="images/producto9.jpg" class="card-img-top" alt="Producto 9">
+                            <div class="card-body">
+                                <h6 class="card-title">Multivitamínico Animal Pak</h6>
+                                <p class="card-text">$65.00</p>
+                                <button class="btn btn-success">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 10 -->
+                    <div class="col-12 col-sm-4 col-md-3 col-lg-2 producto-item" data-categoria="otros">
+                        <div class="card">
+                            <img src="images/producto10.jpg" class="card-img-top" alt="Producto 10">
+                            <div class="card-body">
+                                <h6 class="card-title">Glutamina Dymatize</h6>
+                                <p class="card-text">$38.00</p>
+                                <button class="btn btn-success">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 11 -->
+                    <div class="col-12 col-sm-4 col-md-3 col-lg-2 producto-item" data-categoria="pre-entrenos">
+                        <div class="card">
+                            <img src="images/producto11.jpg" class="card-img-top" alt="Producto 11">
+                            <div class="card-body">
+                                <h6 class="card-title">Pre-Entreno C4 Original</h6>
+                                <p class="card-text">$52.00</p>
+                                <button class="btn btn-success">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 12 -->
+                    <div class="col-12 col-sm-4 col-md-3 col-lg-2 producto-item" data-categoria="proteinas">
+                        <div class="card">
+                            <img src="images/producto12.jpg" class="card-img-top" alt="Producto 12">
+                            <div class="card-body">
+                                <h6 class="card-title">Proteína Casera Muscle Milk</h6>
+                                <p class="card-text">$42.00</p>
+                                <button class="btn btn-success">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 13 -->
+                    <div class="col-12 col-sm-4 col-md-3 col-lg-2 producto-item" data-categoria="otros">
+                        <div class="card">
+                            <img src="images/producto13.jpg" class="card-img-top" alt="Producto 13">
+                            <div class="card-body">
+                                <h6 class="card-title">ZMA Universal Nutrition</h6>
+                                <p class="card-text">$30.00</p>
+                                <button class="btn btn-success">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 14 -->
+                    <div class="col-12 col-sm-4 col-md-3 col-lg-2 producto-item" data-categoria="otros">
+                        <div class="card">
+                            <img src="images/producto14.jpg" class="card-img-top" alt="Producto 14">
+                            <div class="card-body">
+                                <h6 class="card-title">CLA Tonalin</h6>
+                                <p class="card-text">$48.00</p>
+                                <button class="btn btn-success">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 15 -->
+                    <div class="col-12 col-sm-4 col-md-3 col-lg-2 producto-item" data-categoria="creatinas">
+                        <div class="card">
+                            <img src="images/producto15.jpg" class="card-img-top" alt="Producto 15">
+                            <div class="card-body">
+                                <h6 class="card-title">Carnitina Liquid L-Carnitine</h6>
+                                <p class="card-text">$40.00</p>
+                                <button class="btn btn-success">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 16 -->
+                    <div class="col-12 col-sm-4 col-md-3 col-lg-2 producto-item" data-categoria="proteinas">
+                        <div class="card">
+                            <img src="images/producto16.jpg" class="card-img-top" alt="Producto 16">
+                            <div class="card-body">
+                                <h6 class="card-title">Proteína Vegana Plant Protein</h6>
+                                <p class="card-text">$58.00</p>
+                                <button class="btn btn-success">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 17 -->
+                    <div class="col-12 col-sm-4 col-md-3 col-lg-2 producto-item" data-categoria="otros">
+                        <div class="card">
+                            <img src="images/producto17.jpg" class="card-img-top" alt="Producto 17">
+                            <div class="card-body">
+                                <h6 class="card-title">Ganador de Masa Serious Mass</h6>
+                                <p class="card-text">$75.00</p>
+                                <button class="btn btn-success">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 18 -->
+                    <div class="col-12 col-sm-4 col-md-3 col-lg-2 producto-item" data-categoria="otros">
+                        <div class="card">
+                            <img src="images/producto18.jpg" class="card-img-top" alt="Producto 18">
+                            <div class="card-body">
+                                <h6 class="card-title">Aminoácidos EAA</h6>
+                                <p class="card-text">$47.00</p>
+                                <button class="btn btn-success">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 19 -->
+                    <div class="col-12 col-sm-4 col-md-3 col-lg-2 producto-item" data-categoria="vitaminas">
+                        <div class="card">
+                            <img src="images/producto19.jpg" class="card-img-top" alt="Producto 19">
+                            <div class="card-body">
+                                <h6 class="card-title">Vitamina D3 NOW Foods</h6>
+                                <p class="card-text">$25.00</p>
+                                <button class="btn btn-success">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 20 -->
+                    <div class="col-12 col-sm-4 col-md-3 col-lg-2 producto-item" data-categoria="vitaminas">
+                        <div class="card">
+                            <img src="images/producto20.jpg" class="card-img-top" alt="Producto 20">
+                            <div class="card-body">
+                                <h6 class="card-title">Colágeno Hydrolyzed</h6>
+                                <p class="card-text">$44.00</p>
+                                <button class="btn btn-success">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+            </main>
+        </div>
+
+        <div class="container-fluid" id="seccion3">
+            <h1>Sugiere un producto</h1>
+            <h2 class="text-center mb-4">Ayudanos a mejorar y expandirnos</h2>
+            <p class="lead">
+                En NutriForce valoramos la opinión de nuestros clientes. Si tienes alguna sugerencia de producto que te
+                gustaría ver en nuestra tienda, por favor completa el siguiente formulario.
+            </p>
+
+            <form id="formularioContacto" onsubmit="return validarFormulario()">
+
+                <div class="mb-3">
+                    <label for="nombre-producto" class="form-label">Nombre del Producto:</label>
+                    <input type="text" id="nombre-producto" name="nombre-producto" class="form-control"
+                        placeholder="Nombre del producto">
+                    <label class="text-danger form-text" id="errorNombreProducto"></label>
+                </div>
+
+                <div class="mb-3">
+                    <label for="categoria" class="form-label">Categoría:</label>
+                    <select id="categoria" name="categoria" class="form-select">
+                        <option value="">Selecciona una categoría</option>
+                        <option value="proteinas">Proteínas</option>
+                        <option value="pre-entrenos">Pre-Entrenos</option>
+                        <option value="vitaminas">Vitaminas</option>
+                        <option value="creatinas">Creatinas</option>
+                        <option value="quemadores">Quemadores de grasa</option>
+                        <option value="otros">Otros</option>
+                    </select>
+                    <label class="text-danger form-text" id="errorCategoria"></label>
+                </div>
+
+                <div class="mb-3">
+                    <label for="marca" class="form-label">Marca (opcional):</label>
+                    <input type="text" id="marca" name="marca" class="form-control"
+                        placeholder="Ej: Dragon Pharma, ProScience">
+                </div>
+
+                <div class="mb-3">
+                    <label for="descripcion" class="form-label">Descripción del producto:</label>
+                    <textarea id="descripcion" name="descripcion" class="form-control" rows="3"
+                        placeholder="Describe el producto que te gustaría ver en nuestra tienda"></textarea>
+                    <label class="text-danger form-text" id="errorDescripcion"></label>
+                </div>
+
+                <div class="mb-3">
+                    <label for="precio-estimado" class="form-label">Precio estimado (opcional):</label>
+                    <div class="input-group">
+                        <span class="input-group-text">$</span>
+                        <input type="number" id="precio-estimado" name="precio-estimado" class="form-control"
+                            placeholder="0.00" min="0" step="0.01">
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="prioridad" class="form-label">¿Qué tan importante es este producto para ti?</label>
+                    <div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="prioridad" id="baja" value="baja">
+                            <label class="form-check-label" for="baja">Baja</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="prioridad" id="media" value="media">
+                            <label class="form-check-label" for="media">Media</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="prioridad" id="alta" value="alta">
+                            <label class="form-check-label" for="alta">Alta</label>
+                        </div>
+                    </div>
+                    <label class="text-danger form-text" id="errorPrioridad"></label>
+                </div>
+
+                <div class="mb-3">
+                    <label for="correo-electronico" class="form-label">Correo Electrónico:</label>
+                    <input type="email" id="correo-electronico" name="correo-electronico" class="form-control"
+                        placeholder="correo@ejemplo.com">
+                    <label class="text-danger form-text" id="errorCorreo"></label>
+                </div>
+
+                <div class="mb-3 form-check">
+                    <input type="checkbox" class="form-check-input" id="notificaciones">
+                    <label class="form-check-label" for="notificaciones">
+                        Quiero recibir notificaciones cuando este producto esté disponible
+                    </label>
+                </div>
+
+                <div class="d-flex justify-content-start">
+                    <button type="submit" id="btnRegistrar" class="btn btn-primary">Enviar Sugerencia</button>
+                </div>
+            </form>
+
+            <div class="container-fluid my-5">
+
+                <footer class="text-center text-lg-start">
+                    <div class="container d-flex justify-content-center py-5">
+                        <button type="button" class="btn btn-primary btn-lg btn-floating mx-2">
+                            <i class="fab fa-facebook-f"></i>
+                        </button>
+                        <button type="button" class="btn btn-primary btn-lg btn-floating mx-2">
+                            <i class="fab fa-twitter"></i>
+                        </button>
+                        <button type="button" class="btn btn-primary btn-lg btn-floating mx-2">
+                            <i class="fab fa-instagram"></i>
+                        </button>
+                    </div>
+
+                    <div class="text-center text-white p-3" style="background-color: rgba(0, 0, 0, 0.2);">
+                        © 2024 Copyright:
+                        <a class="text-white" href="https://www.unicauca.edu.co/">Universidad del Cauca</a>
+                    </div>
+                    <!-- Copyright -->
+                </footer>
+
+            </div>
+
+
+</body>
+
+</html>
